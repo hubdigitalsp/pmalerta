@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PM Alerta – Segurança e prevenção no dia a dia</title>
+<meta name="description" content="Informação para proteger você, sua casa, seu celular e seus deslocamentos: 5 passos de segurança, prevenção a golpes digitais e telefones de emergência.">
+<meta name="theme-color" content="#0B1F44">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root{--bg:#F3F5F9;--surf:#FFFFFF;--ink:#0B1F44;--mut:#44536E;--line:#D3DAE8;--navy:#0B1F44;--gold:#F5B700;--bad:#B3261E;--badbg:#FBE8E7;--ok:#14794F;--okbg:#E2F3EA;--link:#1B3F9C;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08101F;--surf:#111E38;--ink:#EEF2FA;--mut:#A9B5CC;--line:#273755;--bad:#FF8A84;--badbg:#3A1C20;--ok:#5FD3A0;--okbg:#12362A;--link:#8FB0FF}}
+:root[data-theme="dark"]{--bg:#08101F;--surf:#111E38;--ink:#EEF2FA;--mut:#A9B5CC;--line:#273755;--bad:#FF8A84;--badbg:#3A1C20;--ok:#5FD3A0;--okbg:#12362A;--link:#8FB0FF}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.6rem,11vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.65rem,6vw,2.3rem);font-weight:800}
+h3{font-size:1.15rem;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--link)}
+.wrap{max-width:780px;margin:0 auto;padding:3.2rem 1.25rem}
+nav{position:sticky;top:0;z-index:20;background:var(--navy);padding:env(safe-area-inset-top,0px) 0 0;border-bottom:3px solid var(--gold)}
+nav .in{max-width:780px;margin:0 auto;display:flex;gap:.2rem;overflow-x:auto;padding:.35rem .75rem;scrollbar-width:none}
+nav a{color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:.55rem .8rem;border-radius:999px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.14);outline:none}
+nav a.sos{background:var(--gold);color:var(--navy)}
+.hero{background:var(--navy);color:#fff;border-bottom:6px solid var(--gold)}
+.hero .wrap{padding-top:3rem;padding-bottom:3.5rem}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#D6DEF0;font-size:1.15rem}
+.sms{background:#fff;color:#0B1F44;border-radius:18px 18px 18px 4px;padding:1rem 1.1rem;margin:1.6rem 0;max-width:350px;box-shadow:0 8px 26px rgba(0,0,0,.4);font-size:1rem}
+.sms small{display:block;color:#56627B;margin-bottom:.35rem}
+.sms mark{background:#FFD3D0;color:#8A1A14;padding:0 .2em;border-radius:3px;font-weight:700}
+.sms .tag{display:inline-block;margin-top:.6rem;font-size:.9rem;color:#8A1A14;font-weight:700}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font:700 1rem "Atkinson Hyperlegible",sans-serif;text-decoration:none;padding:.95rem 1.5rem;border-radius:999px;border:0;cursor:pointer;min-height:48px}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff;margin-left:.4rem}
+:is(.btn,summary,.opt,nav a,.tel):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.flags{display:grid;gap:.9rem;margin-top:1.4rem}
+.flag{background:var(--surf);border:1px solid var(--line);border-left:6px solid var(--bad);border-radius:10px;padding:1rem 1.1rem}
+.flag h3{color:var(--bad);margin-bottom:.25em}.flag p{margin:0;color:var(--mut)}
+details{background:var(--surf);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+summary{padding:1rem 1.1rem;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;min-height:52px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.6rem;color:var(--link);line-height:1}
+details[open] summary::after{content:"–"}
+.det{padding:0 1.1rem 1.1rem}.det p{margin:0 0 .7rem;color:var(--mut)}
+.det .do{background:var(--okbg);color:var(--ok);padding:.7rem .9rem;border-radius:8px;font-weight:700;margin:0}
+.rules{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.8rem}
+.rules li{display:flex;gap:.9rem;align-items:flex-start;background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+.ck{flex:none;width:1.65rem;height:1.65rem;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:.95rem}
+.band{background:var(--navy);color:#fff}
+.band p{color:#D6DEF0}
+.ask{display:grid;gap:.8rem;margin-top:1.3rem}
+.ask div{background:rgba(255,255,255,.08);border-left:5px solid var(--gold);border-radius:8px;padding:.9rem 1rem}
+.ask b{color:var(--gold)}
+.quiz{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:1.25rem}
+.q-msg{background:var(--bg);border-radius:12px;padding:.9rem 1rem;margin:.8rem 0 1rem;border:1px dashed var(--line)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.opt{padding:.9rem;border-radius:12px;border:2px solid var(--line);background:var(--surf);color:var(--ink);font:700 1rem "Atkinson Hyperlegible",sans-serif;cursor:pointer;min-height:54px}
+.fb{margin-top:1rem;padding:.9rem 1rem;border-radius:10px}
+.fb.ok{background:var(--okbg);color:var(--ok)}.fb.no{background:var(--badbg);color:var(--bad)}
+.quiz .btn{margin-top:1rem}
+.qbar{height:6px;background:var(--line);border-radius:6px;margin-bottom:1rem;overflow:hidden}.qbar i{display:block;height:100%;background:var(--gold)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:1.4rem 0 0}
+.steps li{counter-increment:s;position:relative;padding:0 0 1.4rem 3rem;border-left:2px solid var(--line);margin-left:1.1rem}
+.steps li::before{content:counter(s);position:absolute;left:-1.1rem;top:-.1rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:800}
+.steps li:last-child{border-left-color:transparent}
+.steps p{margin:.2rem 0 0;color:var(--mut)}
+.tels{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.3rem}
+.tel{display:block;text-decoration:none;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:12px;padding:.9rem 1rem}
+.tel b{display:block;font:800 2rem/1 "Bricolage Grotesque",sans-serif;color:var(--link)}
+.tel span{font-size:.95rem;color:var(--mut)}
+.tel.main{grid-column:1/-1;background:var(--navy);border-color:var(--gold)}
+.tel.main b{color:var(--gold);font-size:2.6rem}.tel.main span{color:#D6DEF0}
+.share{text-align:center}
+footer{background:var(--navy);color:#C9D3E8;text-align:center;padding:2rem 1.25rem 3rem;font-size:.92rem;border-top:6px solid var(--gold)}
+footer p{margin:0 auto .6em}
+@media (min-width:640px){.tels{grid-template-columns:repeat(3,1fr)}.tel.main{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:1.2rem}
+.src{padding-left:1.2rem;margin:0}.src li{margin-bottom:.5rem;overflow-wrap:anywhere}
+.tips{list-style:none;padding:0;margin:0;display:grid;gap:.65rem}
+.tips li{display:flex;gap:.8rem;align-items:flex-start}
+.tips li::before{content:"✓";flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:.85rem;margin-top:.15rem}
+.pathnote{margin:1rem 0 0;color:var(--mut);font-size:.95rem}
+h1,h2,h3,h4{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h4{font-size:1rem;font-weight:800;margin:1.2rem 0 .5rem}
+.wrap{max-width:780px;margin:0 auto;padding:2.4rem 1.25rem}
+.hero .lead{font:800 clamp(1.25rem,5vw,1.7rem)/1.2 "Bricolage Grotesque",sans-serif;margin:0 0 .8rem}
+.hero p{color:#D6DEF0;font-size:1.12rem}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font:700 1rem "Atkinson Hyperlegible",sans-serif;text-decoration:none;padding:.95rem 1.5rem;border-radius:999px;border:0;cursor:pointer;min-height:48px;margin:.2rem .2rem 0 0}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+:is(.btn,summary,.chk,nav a,.tel):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.blk{background:var(--navy);color:#fff;border-top:6px solid var(--gold)}
+.blk .wrap{padding-top:2rem;padding-bottom:1.8rem}
+.blk h2{margin:0 0 .3em;color:#fff}.blk h2 span{color:var(--gold)}
+.blk p{margin:0;color:#D6DEF0}
+.band{background:var(--navy);color:#fff}.band p{color:#D6DEF0}
+.card{background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:1.2rem}
+summary{padding:1rem 1.1rem;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;min-height:54px;align-items:center;font-size:1.08rem}
+summary small{display:block;font-weight:400;color:var(--mut);font-size:.92rem}
+.det{padding:0 1.1rem 1.2rem}
+.det>p{color:var(--mut)}
+.note{margin:1rem 0 0;background:var(--okbg);color:var(--ok);padding:.75rem .95rem;border-radius:8px;font-weight:700}
+.warn{margin:1rem 0 0;background:var(--badbg);color:var(--bad);padding:.75rem .95rem;border-radius:8px;font-weight:700}
+.two{display:grid;gap:.8rem;margin:1rem 0}
+.two div{background:var(--bg);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:8px;padding:.9rem 1rem}
+.two ol{margin:.4rem 0 0;padding-left:1.2rem}.two li{margin-bottom:.25rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:1.2rem 0 0}
+.steps li{counter-increment:s;position:relative;padding:0 0 1.3rem 3rem;border-left:2px solid var(--line);margin-left:1.1rem}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.tels{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.2rem}
+.tel em{display:block;font-style:normal;font-weight:700;margin:.2rem 0 .1rem}
+.tel span{font-size:.93rem;color:var(--mut)}
+.tel.main b{color:var(--gold);font-size:2.6rem}.tel.main span{color:#D6DEF0}.tel.main em{color:#fff}
+.sub{margin:1.4rem 0 .2rem;font-weight:700;color:#fff}
+.bar{height:8px;background:var(--line);border-radius:8px;margin:.3rem 0 1rem;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .25s}
+.chk{display:flex;gap:.9rem;align-items:center;width:100%;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:.85rem 1rem;margin-bottom:.6rem;font:400 1.05rem "Atkinson Hyperlegible",sans-serif;color:var(--ink);cursor:pointer;min-height:54px}
+.chk .bx{flex:none;width:1.7rem;height:1.7rem;border-radius:7px;border:2px solid var(--mut);display:grid;place-items:center;font-weight:800;color:transparent}
+.chk[aria-pressed="true"]{border-color:var(--ok);background:var(--okbg)}
+.chk[aria-pressed="true"] .bx{background:var(--ok);border-color:var(--ok);color:#fff}
+.done{margin:1rem 0 0;padding:.9rem 1rem;border-radius:10px;background:var(--okbg);color:var(--ok);font-weight:700;display:none}
+footer p{margin:0 auto .7em;max-width:62ch}footer a{color:var(--gold)}
+@media (min-width:640px){.tels{grid-template-columns:repeat(3,1fr)}.tel.main{grid-column:auto}.two{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}}
+h1{font-size:clamp(2.8rem,12vw,4.8rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:800}
+.wrap{max-width:780px;margin:0 auto;padding:3rem 1.25rem}
+.hero .wrap{padding-top:3.2rem;padding-bottom:3.5rem}
+:is(.btn,.pick,nav a,.tel):focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.picks{display:grid;gap:1rem;margin-top:1.4rem}
+.pick{display:block;text-decoration:none;color:var(--ink);background:var(--surf);border:1px solid var(--line);border-left:8px solid var(--gold);border-radius:16px;padding:1.3rem 1.3rem 1.2rem}
+.pick h3{margin:0 0 .3em;color:var(--ink)}
+.pick p{margin:0 0 .8em;color:var(--mut)}
+.pick .go{display:inline-block;font-weight:800;color:var(--link)}
+.pick ul{margin:0 0 .9rem;padding-left:1.2rem;color:var(--mut)}
+.three{display:grid;gap:.8rem;margin-top:1.2rem}
+.three div{background:rgba(255,255,255,.08);border-left:5px solid var(--gold);border-radius:8px;padding:.9rem 1rem}
+.three b{color:var(--gold)}
+@media (min-width:640px){.tels{grid-template-columns:repeat(3,1fr)}.tel.main{grid-column:auto}.picks{grid-template-columns:1fr 1fr}}
+.panel[hidden]{display:none}
+body{overflow-wrap:break-word}
+nav a[aria-current="page"]{background:#fff;color:var(--navy)}
+nav a.sos[aria-current="page"]{background:var(--gold);color:var(--navy);box-shadow:0 0 0 3px #fff}
+.chips{display:flex;gap:.5rem;overflow-x:auto;padding:.9rem 1.25rem;max-width:780px;margin:0 auto;scrollbar-width:none}
+.chips a{flex:none;text-decoration:none;font-weight:700;font-size:.95rem;color:var(--ink);background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem}
+.chips a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chips+*{margin-top:0}
+.blk .wrap{padding-top:2rem;padding-bottom:1.8rem}
+</style>
+</head>
+<body>
+
+<nav aria-label="Menu principal"><div class="in">
+  <a href="#inicio" data-tab="inicio">Início</a><a href="#seguranca" data-tab="seguranca">Segurança</a><a href="#golpes" data-tab="golpes">Golpes digitais</a><a class="sos" href="#telefones" data-tab="telefones">Telefones</a>
+</div></nav>
+
+<main>
+<div class="panel" id="inicio">
+<div class="hero"><div class="wrap">
+  <h1>PM <span>Alerta</span></h1>
+  <p class="lead">Informação para deixar seu dia mais seguro</p>
+  <p>Orientações simples para proteger você, sua casa, seu celular e seus deslocamentos. Escolha o assunto abaixo.</p>
+  <a class="btn" href="#paginas">Ver o conteúdo</a><a class="btn alt" href="#telefones">Telefones de emergência</a>
+</div></div>
+<section id="paginas" class="wrap">
+  <h2>Escolha o assunto</h2>
+  <div class="picks">
+    <a class="pick" href="#seguranca">
+      <h3>Segurança no dia a dia</h3>
+      <p>5 passos para proteger sua casa, seus pertences e seus deslocamentos.</p>
+      <ul><li>Segurança residencial</li><li>Segurança pessoal e apps de transporte</li><li>Emergência: SOS do celular e o que fazer se roubarem</li></ul>
+      <span class="go">Abrir página →</span>
+    </a>
+    <a class="pick" href="#golpes">
+      <h3>Golpes digitais</h3>
+      <p>Aprenda a reconhecer, evitar e agir se cair em um golpe.</p>
+      <ul><li>Sinais e golpes mais comuns</li><li>Ajustes que travam golpistas</li><li>Teste: é golpe? e o que fazer se cair</li></ul>
+      <span class="go">Abrir página →</span>
+    </a>
+  </div>
+</section>
+<section class="band"><div class="wrap">
+  <h2>3 hábitos para começar hoje</h2>
+  <div class="three">
+    <div><b>Confira antes de sair.</b> Portas, janelas, fogão e gás. Leva 30 segundos.</div>
+    <div><b>Código e senha são segredo.</b> Nenhum banco ou órgão pede por mensagem ou telefone.</div>
+    <div><b>Configure o SOS do celular</b> e cadastre contatos de emergência antes de precisar.</div>
+  </div>
+</div></section>
+<section class="wrap" style="padding-top:2.4rem">
+  <a class="tel main" href="tel:190"><b>190</b><em>Polícia Militar</em><span>Crimes em andamento e situações de risco à segurança.</span></a>
+  <p style="margin:1rem 0 0"><a class="btn" href="#telefones">Ver todos os telefones</a></p>
+</section>
+</div>
+
+<div class="panel" id="seguranca" hidden>
+<div class="hero"><div class="wrap">
+  <h1>PM <span>Alerta</span></h1>
+  <p class="lead">5 passos para deixar seu dia mais seguro</p>
+  <p>Um guia prático de prevenção para proteger você, sua casa, seu celular e seus deslocamentos. A prevenção começa com pequenas atitudes: confira orientações simples que ajudam a reduzir riscos no dia a dia.</p>
+  <a class="btn" href="#residencial">Começar</a><a class="btn alt" href="#telefones">Telefones de emergência</a>
+</div></div>
+<div class="chips" aria-label="Neste assunto"><a href="#residencial">Residencial</a><a href="#pessoal">Pessoal</a><a href="#emergencia">Emergência</a><a href="#checklist">Checklist</a></div>
+
+<!-- BLOCO 1 -->
+<section id="residencial">
+  <div class="blk"><div class="wrap">
+    <h2>Segurança <span>residencial</span></h2>
+    <p>Sua segurança começa dentro de casa.</p>
+  </div></div>
+  <div class="wrap">
+    <details open><summary><span>Passo 1: faça uma revisão da sua casa antes de sair<small>Uma verificação rápida evita acidentes, danos e situações indesejadas.</small></span></summary><div class="det">
+      <ul class="tips">
+        <li>Confira se portas e janelas estão fechadas e trancadas.</li>
+        <li>Verifique se o fogão está desligado e se não há chamas acesas.</li>
+        <li>Confira os registros dos aparelhos a gás.</li>
+        <li>Desligue equipamentos elétricos que não precisam permanecer ligados.</li>
+        <li>Evite deixar carregadores e aparelhos desnecessários conectados.</li>
+        <li>Observe se existem fios desencapados, tomadas danificadas ou sinais de aquecimento.</li>
+        <li>Confira se as torneiras estão fechadas.</li>
+        <li>Não deixe chaves em locais óbvios, como debaixo do tapete ou em vasos.</li>
+      </ul>
+      <p class="warn"><b>Atenção ao gás:</b> se sentir cheiro de gás, não acione interruptores nem aparelhos elétricos. Abra portas e janelas, feche o registro se for seguro e saia do ambiente.</p>
+      <p class="note"><b>Atenção à eletricidade:</b> não sobrecarregue tomadas com adaptadores e extensões. Não tente consertar instalações elétricas sem qualificação.</p>
+    </div></details>
+  </div>
+</section>
+
+<!-- BLOCO 2 -->
+<section id="pessoal">
+  <div class="blk"><div class="wrap">
+    <h2>Segurança <span>pessoal</span></h2>
+    <p>Na rua, no transporte e com seus pertences.</p>
+  </div></div>
+  <div class="wrap">
+    <details><summary><span>Passo 2: saia com o necessário, não com tudo<small>Quanto menos objetos de valor você carregar, menor a exposição a perdas e furtos.</small></span></summary><div class="det">
+      <ul class="tips">
+        <li>Leve somente os cartões necessários para aquele dia.</li>
+        <li>Evite carregar grandes quantias em dinheiro.</li>
+        <li>Tenha uma pequena quantia separada para despesas essenciais.</li>
+        <li>Evite deixar carteira e celular em bolsos traseiros.</li>
+        <li>Não exponha dinheiro, cartões ou objetos de valor em locais movimentados.</li>
+        <li>Mantenha bolsas e mochilas próximas ao corpo.</li>
+      </ul>
+      <h4>E os aplicativos bancários?</h4>
+      <p>Se você não precisa acessar seu banco durante o dia, pode considerar sair sem o aplicativo bancário instalado no aparelho que leva à rua. Isso é uma escolha pessoal de redução de exposição, não uma garantia de segurança.</p>
+      <h4>Se preferir manter os aplicativos</h4>
+      <ul class="tips">
+        <li>Ative biometria e uma senha forte no celular.</li>
+        <li>Configure limites de Pix e transações.</li>
+        <li>Oculte notificações bancárias na tela bloqueada.</li>
+        <li>Evite deixar senhas anotadas ou salvas sem proteção.</li>
+        <li>Conheça os canais oficiais do banco para bloqueio emergencial.</li>
+      </ul>
+    </div></details>
+
+    <details><summary><span>Passo 3: esteja atento durante o deslocamento<small>A distração reduz sua percepção do ambiente.</small></span></summary><div class="det">
+      <h4 style="margin-top:0">Ao caminhar</h4>
+      <ul class="tips">
+        <li>Evite caminhar olhando continuamente para o celular.</li>
+        <li>Prefira trajetos conhecidos, movimentados e bem iluminados.</li>
+        <li>Evite exibir joias, relógios e aparelhos caros desnecessariamente.</li>
+        <li>Mantenha bolsas e mochilas em posição que permita observá-las.</li>
+        <li>Ao perceber uma situação suspeita, procure um estabelecimento movimentado ou local seguro.</li>
+        <li>Se acreditar que está sendo seguido, não vá diretamente para sua casa.</li>
+      </ul>
+      <h4>No ônibus, trem e metrô</h4>
+      <ul class="tips">
+        <li>Fique atento ao embarcar e desembarcar.</li>
+        <li>Evite deixar o celular exposto próximo às portas.</li>
+        <li>Mantenha bolsas e mochilas sob controle, especialmente em aglomerações.</li>
+        <li>Não deixe objetos sobre bancos ou no chão.</li>
+        <li>Observe seus pertences e o ambiente.</li>
+        <li>Evite dormir profundamente em trajetos nos quais precisa permanecer atento.</li>
+      </ul>
+      <p class="warn"><b>Importante:</b> se alguém tentar roubar seus pertences, priorize sua vida e integridade física. Não reaja nem tente perseguir a pessoa.</p>
+    </div></details>
+
+    <details><summary><span>Passo 4: use aplicativos de transporte com segurança<small>Antes de entrar no carro, faça uma conferência simples.</small></span></summary><div class="det">
+      <h4 style="margin-top:0">Checklist antes de embarcar</h4>
+      <ul class="tips">
+        <li>Confira a placa do veículo.</li>
+        <li>Confira o modelo e a cor do carro.</li>
+        <li>Confira a foto e o nome do motorista.</li>
+        <li>Confirme os dados antes de entrar.</li>
+        <li>Não embarque se alguma informação estiver diferente.</li>
+        <li>Compartilhe a viagem com alguém de confiança.</li>
+        <li>Acompanhe o trajeto pelo aplicativo.</li>
+        <li>Utilize o cinto de segurança, inclusive no banco traseiro.</li>
+      </ul>
+      <h4>Outros cuidados</h4>
+      <ul class="tips">
+        <li>Solicite a viagem de um local seguro, se possível.</li>
+        <li>Evite aceitar viagens combinadas fora da plataforma.</li>
+        <li>Não compartilhe códigos de confirmação com terceiros.</li>
+        <li>Se algo parecer errado, não embarque e utilize os canais de segurança do aplicativo.</li>
+      </ul>
+    </div></details>
+  </div>
+</section>
+
+<!-- BLOCO 3 -->
+<section id="emergencia">
+  <div class="blk"><div class="wrap">
+    <h2><span>Emergência</span></h2>
+    <p>Saber para quem ligar e preparar o celular antes de precisar.</p>
+  </div></div>
+
+  <div id="tel-seg" class="band"><div class="wrap">
+    <h2>Números que você precisa conhecer</h2>
+    <p>Toque no número para ligar. Em situações de risco imediato, procure um local seguro e acione o serviço adequado.</p>
+    <div class="tels">
+      <a class="tel main" href="tel:190"><b>190</b><em>Polícia Militar</em><span>Crimes em andamento e situações de risco à segurança.</span></a>
+      <a class="tel" href="tel:192"><b>192</b><em>SAMU</em><span>Urgências e emergências médicas.</span></a>
+      <a class="tel" href="tel:193"><b>193</b><em>Corpo de Bombeiros</em><span>Incêndios, salvamentos e acidentes com vítimas.</span></a>
+      <a class="tel" href="tel:197"><b>197</b><em>Polícia Civil</em><span>Orientações e atendimento de ocorrências policiais.</span></a>
+      <a class="tel" href="tel:180"><b>180</b><em>Central de Atendimento à Mulher</em><span>Orientação e atendimento a mulheres em situação de violência.</span></a>
+      <a class="tel" href="tel:100"><b>100</b><em>Disque Direitos Humanos</em><span>Denúncias de violações de direitos humanos.</span></a>
+    </div>
+    <p class="sub">Outros números úteis</p>
+    <div class="tels">
+      <a class="tel" href="tel:181"><b>181</b><em>Disque Denúncia</em><span>Denúncia anônima.</span></a>
+      <a class="tel" href="tel:188"><b>188</b><em>CVV</em><span>Apoio emocional 24h.</span></a>
+      <a class="tel" href="tel:199"><b>199</b><em>Defesa Civil</em><span>Enchentes e deslizamentos.</span></a>
+      <a class="tel" href="tel:191"><b>191</b><em>PRF</em><span>Polícia Rodoviária Federal.</span></a>
+    </div>
+  </div></div>
+
+  <div class="wrap">
+    <h2>Seu celular pode ajudar a salvar sua vida</h2>
+    <p>Muita gente usa o celular todos os dias, mas nunca configurou os recursos de emergência do próprio aparelho. Eles facilitam o pedido de ajuda e permitem que pessoas próximas recebam informações importantes.</p>
+
+    <details><summary><span>Passo 5: prepare seu celular para uma emergência<small>Configure antes de precisar.</small></span></summary><div class="det">
+      <ul class="tips">
+        <li>SOS de emergência.</li>
+        <li>Contatos de emergência.</li>
+        <li>Informações médicas.</li>
+        <li>Localização e compartilhamento de emergência.</li>
+        <li>Bloqueio e localização remota do aparelho.</li>
+      </ul>
+    </div></details>
+
+    <details><summary><span>SOS de emergência</span></summary><div class="det">
+      <div class="two">
+        <div><b>No Android</b>
+          <ol><li>Abra as configurações do celular.</li><li>Procure por “Segurança e emergência”.</li><li>Entre em “SOS de emergência”.</li><li>Siga as instruções para configurar o recurso.</li><li>Cadastre contatos de emergência e revise as opções disponíveis.</li></ol></div>
+        <div><b>No iPhone</b>
+          <ol><li>Abra Ajustes.</li><li>Entre em “SOS de Emergência”.</li><li>Confira as opções de chamada de emergência.</li><li>Configure seus contatos de emergência pelo aplicativo Saúde.</li><li>Conheça o modo de acionamento disponível no seu modelo.</li></ol></div>
+      </div>
+      <p>Em aparelhos Android compatíveis, pressionar o botão liga/desliga cinco vezes ou mais pode iniciar as ações de emergência configuradas. Dependendo do aparelho, elas podem incluir chamada de emergência, compartilhamento de localização e gravação de vídeo.</p>
+      <p class="warn">O funcionamento exato depende do aparelho, da versão do sistema e das configurações. Conheça o recurso antes de precisar utilizá-lo e evite iniciar chamadas de emergência acidentalmente.</p>
+    </div></details>
+
+    <details><summary><span>Informações médicas na tela bloqueada</span></summary><div class="det">
+      <p>Imagine sofrer um acidente e não conseguir se comunicar. Informações básicas na tela bloqueada podem ajudar quem presta o primeiro atendimento.</p>
+      <h4 style="margin-top:0">Considere cadastrar</h4>
+      <ul class="tips">
+        <li>Nome completo.</li><li>Alergias importantes.</li><li>Condições médicas relevantes.</li><li>Medicamentos de uso contínuo.</li><li>Tipo sanguíneo, se conhecido e confirmado.</li><li>Contatos de familiares ou pessoas de confiança.</li>
+      </ul>
+      <p class="warn">Não coloque informações que não conhece ou não tem certeza.</p>
+      <div class="two">
+        <div><b>No Android</b><br>Configurações → Segurança e emergência → Informações médicas ou Informações de emergência. O nome e a localização dessas opções variam conforme o fabricante.</div>
+        <div><b>No iPhone</b>
+          <ol><li>Abra o aplicativo Saúde.</li><li>Toque na sua foto ou perfil.</li><li>Entre em “Ficha Médica”.</li><li>Preencha as informações relevantes.</li><li>Adicione contatos de emergência.</li><li>Confira se a exibição na tela bloqueada está ativada.</li></ol></div>
+      </div>
+    </div></details>
+
+    <details><summary><span>Contatos de emergência</span></summary><div class="det">
+      <p>Escolha pessoas que possam ser contatadas caso você sofra um acidente ou precise de ajuda.</p>
+      <ul class="tips">
+        <li>Familiar próximo.</li><li>Companheiro ou companheira.</li><li>Pessoa de confiança que consiga agir rapidamente.</li>
+      </ul>
+      <p class="note">Avise essas pessoas que foram cadastradas como contatos de emergência e mantenha os números atualizados.</p>
+    </div></details>
+
+    <details><summary><span>Proteja seu celular contra roubo</span></summary><div class="det">
+      <ul class="tips">
+        <li>Use senha de bloqueio forte, evitando datas de nascimento e sequências óbvias.</li>
+        <li>Ative biometria.</li>
+        <li>Ative a localização do aparelho.</li>
+        <li>Configure a localização e o bloqueio remoto pelo serviço oficial do fabricante.</li>
+        <li>Ative a proteção contra roubo, se disponível no seu aparelho.</li>
+        <li>Configure o PIN do chip, lembrando que ele não substitui a senha de bloqueio do celular.</li>
+        <li>Oculte notificações sensíveis na tela bloqueada.</li>
+        <li>Mantenha o sistema operacional atualizado.</li>
+      </ul>
+    </div></details>
+
+    <details><summary><span>Conheça o Celular Seguro</span></summary><div class="det">
+      <p>O Celular Seguro é uma iniciativa do Governo Federal que permite registrar o aparelho, cadastrar contatos de confiança e emitir alertas em caso de roubo, furto ou extravio.</p>
+      <p>Uma pessoa de confiança previamente cadastrada pode ajudar a emitir o alerta caso você não consiga acessar sua conta. A disponibilidade dos bloqueios depende da opção escolhida e dos parceiros envolvidos.</p>
+      <p><a href="https://celularseguro.mj.gov.br/" target="_blank" rel="noopener">celularseguro.mj.gov.br</a></p>
+    </div></details>
+
+    <h2 style="margin-top:2.2rem">O que fazer se roubarem seu celular?</h2>
+    <p>Não tente recuperar o aparelho por conta própria. Vá para um local seguro e siga estes passos:</p>
+    <ol class="steps">
+      <li><h3>Bloqueie o aparelho e a linha</h3><p>Utilize o Celular Seguro ou entre em contato com sua operadora para solicitar o bloqueio.</p></li>
+      <li><h3>Proteja suas contas bancárias</h3><p>Entre em contato com os bancos pelos canais oficiais e solicite o bloqueio dos acessos necessários.</p></li>
+      <li><h3>Proteja seus e-mails e contas importantes</h3><p>Altere senhas, encerre sessões e revogue acessos quando necessário, utilizando outro dispositivo seguro.</p></li>
+      <li><h3>Registre um boletim de ocorrência</h3><p>Procure a Polícia Civil ou utilize a Delegacia Eletrônica do seu estado, quando disponível.</p></li>
+      <li><h3>Avise seus contatos</h3><p>Informe que seu aparelho foi roubado para evitar que criminosos utilizem sua identidade para pedir dinheiro ou enviar mensagens.</p></li>
+    </ol>
+    <p class="warn"><b>Atenção:</b> não tente negociar com criminosos nem clique em links recebidos por SMS ou mensagens prometendo localizar ou devolver seu aparelho.</p>
+  </div>
+</section>
+
+<section id="checklist" class="wrap">
+  <h2>Checklist: estou preparado para sair?</h2>
+  <p>Antes de começar o dia, faça uma revisão rápida. Toque em cada item para marcar.</p>
+  <div class="card">
+    <div class="bar" aria-hidden="true"><i id="pb"></i></div>
+    <div id="list"></div>
+    <div class="done" id="done">Tudo certo! Bom dia e volte em segurança.</div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:0">
+  <h2>Fontes e materiais para consulta</h2>
+  <p>Para aprofundar e consultar orientações oficiais:</p>
+  <div class="card"><ol class="src">
+    <li>Celular Seguro, Ministério da Justiça: <a href="https://celularseguro.mj.gov.br/" target="_blank" rel="noopener">celularseguro.mj.gov.br</a></li>
+    <li>Google, segurança e SOS de emergência no Android: <a href="https://support.google.com/android/" target="_blank" rel="noopener">support.google.com/android</a></li>
+    <li>Apple, SOS de emergência: <a href="https://support.apple.com/" target="_blank" rel="noopener">support.apple.com</a></li>
+    <li>Apple, Ficha Médica: <a href="https://support.apple.com/" target="_blank" rel="noopener">support.apple.com</a></li>
+    <li>Uber, segurança nas viagens: <a href="https://www.uber.com/br/pt-br/safety/" target="_blank" rel="noopener">uber.com/br/pt-br/safety</a></li>
+    <li>Polícia Militar do Estado de São Paulo: <a href="https://www.policiamilitar.sp.gov.br/" target="_blank" rel="noopener">policiamilitar.sp.gov.br</a></li>
+    <li>Ministério da Saúde, SAMU 192: <a href="https://www.gov.br/saude/" target="_blank" rel="noopener">gov.br/saude</a></li>
+    <li>Corpo de Bombeiros do Estado de São Paulo: <a href="https://www.corpodebombeiros.sp.gov.br/" target="_blank" rel="noopener">corpodebombeiros.sp.gov.br</a></li>
+  </ol></div>
+</section>
+
+
+
+</div>
+
+<div class="panel" id="golpes" hidden>
+<div class="hero"><div class="wrap">
+  <h1>PM <span>Alerta</span></h1>
+  <p>Golpe digital começa com uma mensagem que parece normal. Aprenda a reconhecer em 2 minutos, antes de clicar, pagar ou passar um código.</p>
+  <div class="sms" aria-label="Exemplo de mensagem de golpe">
+    <small>Mensagem de número desconhecido</small>
+    Seu CPF será <mark>bloqueado hoje</mark>. Regularize agora em <mark>bit.ly/regulariza-ja</mark>
+    <span class="tag">Isto é golpe. Apague e não clique.</span>
+  </div>
+  <a class="btn" href="#sinais">Aprender agora</a><a class="btn alt" href="#telefones">Telefones úteis</a>
+</div></div>
+<div class="chips" aria-label="Neste assunto"><a href="#sinais">Sinais</a><a href="#tipos">Golpes comuns</a><a href="#ative">Ative agora</a><a href="#habitos">Proteção</a><a href="#teste">Teste</a><a href="#vitima">Caí em golpe</a></div>
+
+<section id="sinais" class="wrap">
+  <h2>3 sinais de que é golpe</h2>
+  <p>Quase todo golpe tem pelo menos um destes sinais. Se você viu um, pare.</p>
+  <div class="flags">
+    <div class="flag"><h3>Pressa</h3><p>“Hoje”, “agora”, “últimas horas”. O golpista não quer que você pense nem consulte ninguém.</p></div>
+    <div class="flag"><h3>Medo ou prêmio</h3><p>Conta bloqueada, multa, dívida, processo, ou um prêmio que você nunca pediu.</p></div>
+    <div class="flag"><h3>Pedido de dado ou dinheiro</h3><p>Senha, código por SMS, Pix, “taxa para liberar”. Banco e órgão público não pedem isso por mensagem ou telefone.</p></div>
+  </div>
+</section>
+
+<section id="tipos" class="wrap" style="padding-top:0">
+  <h2>Golpes mais comuns</h2>
+  <p>Toque em cada um para ver como funciona e o que fazer.</p>
+  <details><summary>Falsa central do banco</summary><div class="det">
+    <p>Ligam dizendo que há compra suspeita e pedem senha, código ou que você “transfira para uma conta segura”. Às vezes já sabem seu nome e CPF.</p>
+    <p class="do">Desligue e ligue você mesmo para o número que está atrás do cartão.</p></div></details>
+  <details><summary>WhatsApp clonado</summary><div class="det">
+    <p>Um contato “seu” pede dinheiro com urgência ou um código de 6 dígitos que chegou por SMS. Esse código dá acesso ao seu WhatsApp.</p>
+    <p class="do">Nunca passe o código. Ligue para a pessoa e ative a verificação em duas etapas.</p></div></details>
+  <details><summary>Link falso por SMS, e-mail ou rede social</summary><div class="det">
+    <p>Entrega de encomenda, CPF irregular, fatura vencida, multa. O link leva a um site igual ao verdadeiro, só para roubar seus dados.</p>
+    <p class="do">Não clique. Abra o aplicativo ou site oficial digitando o endereço você mesmo.</p></div></details>
+  <details><summary>Venda falsa e “Pix errado”</summary><div class="det">
+    <p>Anúncio barato demais, vendedor que só aceita Pix, ou alguém que “enviou Pix errado” e pede devolução por outra conta.</p>
+    <p class="do">Confira o valor no app do seu banco. Para devolver, use sempre a opção de devolução do próprio Pix.</p></div></details>
+  <details><summary>Falso parente com número novo</summary><div class="det">
+    <p>“Oi mãe, mudei de número, salva aí.” Depois vem a história de conta bloqueada e o pedido de Pix.</p>
+    <p class="do">Ligue no número antigo ou faça uma pergunta que só a pessoa saberia responder.</p></div></details>
+  <details><summary>Investimento e emprego fáceis</summary><div class="det">
+    <p>“Ganhe R$ 500 por dia curtindo vídeos”, “dobre seu dinheiro em 24h”, vaga que exige pagar “taxa de cadastro”.</p>
+    <p class="do">Renda garantida e rápida não existe. Emprego de verdade não cobra para contratar.</p></div></details>
+  <details><summary>Golpe do amor</summary><div class="det">
+    <p>Alguém que você só conhece pela internet cria vínculo, e depois pede dinheiro para uma emergência, viagem ou alfândega.</p>
+    <p class="do">Nunca envie dinheiro a quem você não conhece pessoalmente. Converse com um familiar de confiança.</p></div></details>
+  <details><summary>Boleto adulterado</summary><div class="det">
+    <p>O boleto parece o verdadeiro, mas o beneficiário é outro. Pode chegar por e-mail, WhatsApp ou até impresso.</p>
+    <p class="do">Confira o nome do beneficiário no app do banco antes de confirmar o pagamento.</p></div></details>
+  <details><summary>QR code falso</summary><div class="det">
+    <p>Adesivos colados sobre QR codes de cardápios, estacionamentos e cobranças que levam a páginas de golpe ou pagamento para a conta errada.</p>
+    <p class="do">Antes de pagar, confira o nome do recebedor na tela do banco. Desconfie de adesivo colado por cima.</p></div></details>
+  <details><summary>Falso policial, advogado ou “oficial de justiça”</summary><div class="det">
+    <p>Dizem que você tem processo, que um familiar foi preso ou que precisa pagar uma “fiança” ou taxa imediata.</p>
+    <p class="do">Polícia e Justiça não cobram por Pix nem por telefone. Ligue para a unidade oficial e confirme.</p></div></details>
+</section>
+
+<section id="ative" class="wrap">
+  <h2>Ative agora: ajustes que travam golpistas</h2>
+  <p>Cinco minutos de configuração hoje evitam semanas de dor de cabeça. Toque para ver como.</p>
+  <details open><summary>WhatsApp: confirmação em duas etapas</summary><div class="det">
+    <p>Cria um PIN que o golpista precisa digitar mesmo que consiga o código por SMS.</p>
+    <p class="do">Caminho: Configurações, Conta, Confirmação em duas etapas, Ativar.</p></div></details>
+  <details><summary>WhatsApp: quem pode me colocar em grupos</summary><div class="det">
+    <p>Golpistas adicionam pessoas em grupos falsos de “investimento” e “emprego”.</p>
+    <p class="do">Caminho: Configurações, Privacidade, Grupos, escolha “Meus contatos”. Faça o mesmo com foto de perfil.</p></div></details>
+  <details><summary>Conta Google ou Apple: verificação em duas etapas</summary><div class="det">
+    <p>É a chave de tudo: e-mail, fotos, localização e recuperação de senhas. Prefira aplicativo autenticador ou chave de acesso em vez de SMS, quando disponível.</p>
+    <p class="do">Procure “Segurança” na sua conta e ative a verificação em duas etapas.</p></div></details>
+  <details><summary>Banco: limite do Pix e alertas</summary><div class="det">
+    <p>Reduza o limite do Pix, principalmente o noturno, e ative notificações de toda transação. Assim você percebe na hora qualquer movimento estranho.</p>
+    <p class="do">Se cair em golpe, peça a contestação do Pix (MED) pelo app do banco o quanto antes.</p></div></details>
+  <details><summary>Instale aplicativos só nas lojas oficiais</summary><div class="det">
+    <p>Aplicativos baixados por link ou arquivo enviado por mensagem podem dar controle do seu celular ao golpista.</p>
+    <p class="do">Baixe apenas pela Play Store ou App Store, e mantenha o sistema atualizado.</p></div></details>
+  <p class="pathnote">Os nomes dos menus podem mudar conforme o aparelho e a versão do aplicativo. Se não achar, use a busca nas configurações.</p>
+</section>
+
+<section id="familia" class="wrap" style="padding-top:0">
+  <h2>Proteja quem mais é alvo: pais e avós</h2>
+  <div class="card"><ul class="tips">
+    <li><div><b>Converse sem julgar.</b> Qualquer pessoa pode cair. Combine que ela sempre vai te ligar antes de fazer um Pix incomum.</div></li>
+    <li><div><b>Combine uma palavra-código</b> em família, para confirmar pedidos urgentes de dinheiro.</div></li>
+    <li><div><b>Ajude a configurar:</b> duas etapas no WhatsApp, limite baixo de Pix e alertas de transação.</div></li>
+    <li><div><b>Ensine a regra de ouro:</b> código e senha nunca se passam, para ninguém, em nenhuma situação.</div></li>
+    <li><div><b>Deixe os telefones à mão:</b> do banco, do familiar de confiança e da polícia.</div></li>
+  </ul></div>
+</section>
+
+<section id="habitos" class="band"><div class="wrap">
+  <h2>6 hábitos que protegem</h2>
+  <ul class="rules" style="color:var(--ink)">
+    <li><span class="ck">✓</span><div><b>Verificação em duas etapas</b> ativada no WhatsApp, e-mail, redes sociais e banco.</div></li>
+    <li><span class="ck">✓</span><div><b>Código é segredo.</b> Nunca informe a ninguém, nem a quem diz ser do banco.</div></li>
+    <li><span class="ck">✓</span><div><b>Respire antes de agir.</b> Golpe depende da sua pressa.</div></li>
+    <li><span class="ck">✓</span><div><b>Confirme por outro canal.</b> Ligue para quem pediu, no número que você já tinha.</div></li>
+    <li><span class="ck">✓</span><div><b>Limite o Pix</b>, principalmente o noturno, no aplicativo do seu banco.</div></li>
+    <li><span class="ck">✓</span><div><b>Senhas diferentes</b> para cada serviço, e nunca use data de nascimento.</div></li>
+  </ul>
+  <h3 style="margin-top:2rem">Antes de clicar, pergunte</h3>
+  <div class="ask">
+    <div><b>Quem mandou?</b> Eu conheço e esperava essa mensagem?</div>
+    <div><b>O que pede?</b> Dinheiro, senha ou código?</div>
+    <div><b>Tem pressa?</b> Quem tem razão não precisa me apressar.</div>
+    <div><b>Posso confirmar?</b> Ligando ou entrando no app oficial.</div>
+  </div>
+</div></section>
+
+<section id="teste" class="wrap">
+  <h2>Teste: é golpe?</h2>
+  <p>Veja se você reconhece. São 5 mensagens.</p>
+  <div class="quiz" id="quiz" aria-live="polite"></div>
+</section>
+
+<section id="vitima" class="wrap" style="padding-top:0">
+  <h2>Caí em um golpe. E agora?</h2>
+  <p>Aja rápido e com calma. Quanto antes, maiores as chances de bloquear o prejuízo. E lembre: qualquer pessoa pode cair, não tenha vergonha de pedir ajuda.</p>
+  <ol class="steps">
+    <li><h3>Ligue para o seu banco</h3><p>Peça bloqueio da conta e do cartão e abra a contestação do Pix (MED) pelo aplicativo ou telefone oficial.</p></li>
+    <li><h3>Guarde as provas</h3><p>Prints das conversas, comprovantes, links, número e perfil do golpista. Não apague nada.</p></li>
+    <li><h3>Registre um boletim de ocorrência</h3><p>Pela Delegacia Eletrônica do seu estado (em SP: delegaciaeletronica.policiacivil.sp.gov.br) ou na delegacia mais próxima.</p></li>
+    <li><h3>Troque suas senhas</h3><p>Comece pelo e-mail e pelo banco. Ative a verificação em duas etapas e saia de todos os aparelhos conectados.</p></li>
+    <li><h3>Avise seus contatos</h3><p>Se foi o WhatsApp, avise para que ninguém caia no mesmo golpe.</p></li>
+  </ol>
+</section>
+
+<section id="tel-golpes" class="band"><div class="wrap">
+  <h2>Telefones de emergência</h2>
+  <p>Toque no número para ligar. As ligações são gratuitas.</p>
+  <div class="tels">
+    <a class="tel main" href="tel:190"><b>190</b><span>Polícia Militar. Crime em andamento ou ameaça.</span></a>
+    <a class="tel" href="tel:192"><b>192</b><span>SAMU. Emergência médica e resgate.</span></a>
+    <a class="tel" href="tel:193"><b>193</b><span>Bombeiros. Incêndio, resgate e acidentes.</span></a>
+    <a class="tel" href="tel:197"><b>197</b><span>Polícia Civil. Denúncias e informações.</span></a>
+    <a class="tel" href="tel:181"><b>181</b><span>Disque Denúncia. Anônimo.</span></a>
+    <a class="tel" href="tel:180"><b>180</b><span>Central de Atendimento à Mulher.</span></a>
+    <a class="tel" href="tel:100"><b>100</b><span>Direitos Humanos. Crianças, idosos e pessoas com deficiência.</span></a>
+    <a class="tel" href="tel:188"><b>188</b><span>CVV. Apoio emocional 24h.</span></a>
+    <a class="tel" href="tel:199"><b>199</b><span>Defesa Civil. Enchentes, deslizamentos.</span></a>
+    <a class="tel" href="tel:191"><b>191</b><span>Polícia Rodoviária Federal.</span></a>
+  </div>
+</div></section>
+
+<section class="wrap" style="padding-top:0">
+  <h2>Onde denunciar e se informar</h2>
+  <div class="card"><ol class="src">
+    <li>Delegacia Eletrônica de SP, boletim de ocorrência online: <a href="https://www.delegaciaeletronica.policiacivil.sp.gov.br/" target="_blank" rel="noopener">delegaciaeletronica.policiacivil.sp.gov.br</a></li>
+    <li>Banco Central do Brasil, orientações sobre Pix e fraudes: <a href="https://www.bcb.gov.br/" target="_blank" rel="noopener">bcb.gov.br</a></li>
+    <li>Consumidor.gov.br, reclamações contra empresas: <a href="https://www.consumidor.gov.br/" target="_blank" rel="noopener">consumidor.gov.br</a></li>
+    <li>Central de Ajuda do WhatsApp: <a href="https://faq.whatsapp.com/" target="_blank" rel="noopener">faq.whatsapp.com</a></li>
+  </ol></div>
+  <p class="pathnote">Confirme sempre os endereços digitando você mesmo no navegador. Desconfie de links recebidos por mensagem.</p>
+</section>
+
+
+
+</div>
+
+<div class="panel" id="telefones" hidden>
+<div class="blk"><div class="wrap"><h2><span>Telefones</span> de emergência</h2><p>Toque no número para ligar.</p></div></div>
+<section class="wrap">
+  
+  <p>Toque no número para ligar. Em situações de risco imediato, procure um local seguro e acione o serviço adequado.</p>
+  <div class="tels">
+    <a class="tel main" href="tel:190"><b>190</b><em>Polícia Militar</em><span>Crimes em andamento e situações de risco à segurança.</span></a>
+    <a class="tel" href="tel:192"><b>192</b><em>SAMU</em><span>Urgências e emergências médicas.</span></a>
+    <a class="tel" href="tel:193"><b>193</b><em>Corpo de Bombeiros</em><span>Incêndios, salvamentos e acidentes com vítimas.</span></a>
+    <a class="tel" href="tel:197"><b>197</b><em>Polícia Civil</em><span>Orientações e atendimento de ocorrências policiais.</span></a>
+    <a class="tel" href="tel:180"><b>180</b><em>Central de Atendimento à Mulher</em><span>Orientação e atendimento a mulheres em situação de violência.</span></a>
+    <a class="tel" href="tel:100"><b>100</b><em>Disque Direitos Humanos</em><span>Denúncias de violações de direitos humanos.</span></a>
+    <a class="tel" href="tel:181"><b>181</b><em>Disque Denúncia</em><span>Denúncia anônima.</span></a>
+    <a class="tel" href="tel:188"><b>188</b><em>CVV</em><span>Apoio emocional 24h.</span></a>
+    <a class="tel" href="tel:191"><b>191</b><em>PRF</em><span>Polícia Rodoviária Federal.</span></a>
+    <a class="tel" href="tel:199"><b>199</b><em>Defesa Civil</em><span>Enchentes e deslizamentos.</span></a>
+  </div>
+</section>
+</div>
+</main>
+
+<section class="wrap share">
+  <h2>Compartilhe com quem você ama</h2>
+  <p style="margin-left:auto;margin-right:auto">Uma informação pode evitar um grande prejuízo. Envie para sua família e amigos.</p>
+  <button class="btn" id="share" type="button">Compartilhar</button>
+  <p id="sharemsg" style="margin:1rem auto 0;color:var(--mut)"></p>
+</section>
+
+<footer>
+  <p><b>PM Alerta</b>. Informação, prevenção e conscientização para um cotidiano mais seguro.</p>
+  <p>Este material tem finalidade exclusivamente educativa. Seu objetivo é compartilhar orientações preventivas para ajudar as pessoas a adotarem hábitos mais seguros em casa, nas ruas, no transporte e no uso de dispositivos móveis.</p>
+  <p>As recomendações não garantem que crimes ou acidentes sejam evitados e não substituem orientações de autoridades, profissionais habilitados ou serviços de emergência.</p>
+  <!-- Quando a parceria for autorizada, acrescente aqui a linha aprovada pela corporação, ex.: "Iniciativa em parceria com a Polícia Militar." -->
+  <p>Em caso de emergência, ligue 190.</p>
+</footer>
+
+<script>
+
+(function(){
+var Q=[
+ {m:"“Aqui é do seu banco. Detectamos uma compra estranha. Informe o código que enviamos por SMS para cancelar.”",g:1,e:"Golpe. O banco nunca pede o código que ele mesmo enviou."},
+ {m:"“Sua encomenda não foi entregue. Atualize o endereço neste link em 24h ou será devolvida.”",g:1,e:"Golpe. Tem pressa e link desconhecido. Veja o rastreio no site oficial da loja."},
+ {m:"Você abre o app do seu banco, digitado por você, e vê uma notificação de fatura disponível.",g:0,e:"Seguro. Você chegou pelo caminho oficial, sem clicar em link de terceiros."},
+ {m:"“Oi pai, troquei de número, salva aí. Preciso pagar uma conta urgente, pode fazer um Pix?”",g:1,e:"Golpe do falso parente. Ligue para o número antigo antes de qualquer Pix."},
+ {m:"Seu banco liga e diz “não passe nenhum código. Para sua segurança, desligue e ligue no número do cartão.”",g:0,e:"Seguro. É exatamente o comportamento de um atendimento verdadeiro."}
+];
+var i=0,score=0,box=document.getElementById("quiz");
+function show(){
+ if(i>=Q.length){
+  var msg=score===Q.length?"Perfeito! Você já sabe se proteger.":(score>=3?"Muito bem, mas releia os sinais de golpe.":"Revise os sinais e os golpes comuns acima.");
+  box.innerHTML="<h3>Você acertou "+score+" de "+Q.length+"</h3><p>"+msg+"</p><button class='btn' id='again' type='button'>Refazer</button>";
+  document.getElementById("again").onclick=function(){i=0;score=0;show()};return}
+ var q=Q[i];
+ box.innerHTML="<div class='qbar'><i style='width:"+(i/Q.length*100)+"%'></i></div><b>Pergunta "+(i+1)+" de "+Q.length+"</b><div class='q-msg'>"+q.m+"</div><div class='opts'><button class='opt' type='button' data-a='1'>É golpe</button><button class='opt' type='button' data-a='0'>É seguro</button></div><div id='fb'></div>";
+ var bs=box.querySelectorAll(".opt");
+ for(var k=0;k<bs.length;k++){bs[k].onclick=function(){
+  var right=(+this.getAttribute("data-a"))===q.g;
+  if(right)score++;
+  for(var j=0;j<bs.length;j++)bs[j].disabled=true;
+  document.getElementById("fb").innerHTML="<div class='fb "+(right?"ok":"no")+"'><b>"+(right?"Certo! ":"Não foi dessa vez. ")+"</b>"+q.e+"</div><button class='btn' id='nx' type='button'>"+(i<Q.length-1?"Próxima":"Ver resultado")+"</button>";
+  document.getElementById("nx").onclick=function(){i++;show()};
+ }}
+}
+show();
+})();
+
+
+(function(){
+var items=["Portas e janelas conferidas.","Fogão e aparelhos a gás verificados.","Equipamentos elétricos desnecessários desligados.","Carteira e objetos essenciais separados.","Celular protegido com senha segura.","SOS de emergência configurado.","Contatos de emergência cadastrados.","Localização e bloqueio remoto configurados.","Rota e transporte planejados."];
+var st=items.map(function(){return false}),list=document.getElementById("list"),pb=document.getElementById("pb"),dn=document.getElementById("done");
+items.forEach(function(t,n){
+ var b=document.createElement("button");b.type="button";b.className="chk";b.setAttribute("aria-pressed","false");
+ b.innerHTML="<span class='bx' aria-hidden='true'>✓</span><span></span>";b.lastChild.textContent=t;
+ b.onclick=function(){st[n]=!st[n];b.setAttribute("aria-pressed",st[n]?"true":"false");upd()};
+ list.appendChild(b);
+});
+function upd(){var c=st.filter(Boolean).length;pb.style.width=(c/items.length*100)+"%";dn.style.display=c===items.length?"block":"none"}
+})();
+
+(function(){
+var panels=[].slice.call(document.querySelectorAll(".panel")),tabs=[].slice.call(document.querySelectorAll("nav a[data-tab]"));
+function show(id){
+ panels.forEach(function(p){p.hidden=(p.id!==id)});
+ tabs.forEach(function(t){if(t.getAttribute("data-tab")===id){t.setAttribute("aria-current","page")}else{t.removeAttribute("aria-current")}});
+ var names={inicio:"Início",seguranca:"Segurança",golpes:"Golpes digitais",telefones:"Telefones"};
+ document.title="PM Alerta – "+(names[id]||"Início");
+}
+function route(){
+ var h=decodeURIComponent(location.hash.slice(1))||"inicio";
+ var el=document.getElementById(h);
+ var panel=el?(el.classList.contains("panel")?el:el.closest(".panel")):null;
+ if(!panel){show("inicio");window.scrollTo(0,0);return}
+ show(panel.id);
+ if(el===panel){window.scrollTo(0,0)}
+ else{if(el.tagName==="DETAILS")el.open=true;el.scrollIntoView()}
+}
+window.addEventListener("hashchange",route);route();
+})();
+(function(){
+var sb=document.getElementById("share"),sm=document.getElementById("sharemsg");
+sb.onclick=function(){
+ var d={title:"PM Alerta",text:"Informação para deixar seu dia mais seguro:",url:location.origin+location.pathname};
+ if(navigator.share){navigator.share(d).catch(function(){})}
+ else{window.open("https://wa.me/?text="+encodeURIComponent(d.text+" "+d.url),"_blank","noopener");sm.textContent="Abrindo o WhatsApp para compartilhar."}
+};
+})();
+</script>
+</body>
+</html>
